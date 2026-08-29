@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Ridgefly</string>
+    <string name="title_activity_main">Ridgefly</string>
+    <string name="package_name">com.ridgefly.game</string>
+    <string name="custom_url_scheme">com.ridgefly.game</string>
+</resources>
